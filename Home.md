@@ -1,9 +1,5 @@
-Welcome to the frenchtechviet.github.io wiki!
+This is the Github Pages hosted website. For the project management and documentation guidelines on how to make modifications / publish content, please refer to the source website: 
 
-## How to publish anything
+[FTV Website Project](https://github.com/frenchtechviet/FTV-Website)
 
-TODO @Nicolas
-
-## Writing a news post
-
-Want to write a news post? It's very easy. But please make sure to follow the [Publishing Guidelines](https://github.com/frenchtechviet/frenchtechviet.github.io/wiki/Publishing-Guidelines)
+[FTV Website Wiki](https://github.com/frenchtechviet/FTV-Website/wiki)
